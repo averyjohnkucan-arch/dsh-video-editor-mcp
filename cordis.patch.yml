@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-video-editor-mcp
+      name: dsh-video-editor-mcp
+      config: {}
